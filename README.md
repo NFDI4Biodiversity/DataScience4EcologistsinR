@@ -13,21 +13,21 @@ For any questions regarding the tutorials, or for details on available training 
 
 ## Tidy Data
 
-![Playlist tidy data (4 parts)](https://www.youtube.com/playlist?list=PL06Unzn1hDrjw4nOQk7ZfZmZ8vJ48aDy_)
+[Playlist tidy data (4 parts)](https://www.youtube.com/playlist?list=PL06Unzn1hDrjw4nOQk7ZfZmZ8vJ48aDy_)
 
 Code: Gerber, N. (2022). Data Science for Ecologists in R - TidyData [R]. GitHub. https://github.com/DataScience4EcologistsR/TidyData
 
-![Introduction to Tidy data - Tidy Data part 1](https://youtu.be/PFoFHOD1sVw)
+[Introduction to Tidy data - Tidy Data part 1](https://youtu.be/PFoFHOD1sVw)
 
-![Data preparation - Tidy Data part 2](https://youtu.be/5uc7pesJ7Nk)
+[Data preparation - Tidy Data part 2](https://youtu.be/5uc7pesJ7Nk)
 
-![Importing data in R - Tidy Data part 3](https://youtu.be/DhL4uOtmc48)
+[Importing data in R - Tidy Data part 3](https://youtu.be/DhL4uOtmc48)
 
-![Importing Data into R Structuring and summarizing Data - Tidy Data 4](https://youtu.be/9sQ_ipicsTA)
+[Importing Data into R Structuring and summarizing Data - Tidy Data 4](https://youtu.be/9sQ_ipicsTA)
 
 ## Linear Models
 
-![Playlist linear models (11 parts)](https://www.youtube.com/playlist?list=PL06Unzn1hDrizkhhD0L9nROFnfqxtBVwY)
+[Playlist linear models (11 parts)](https://www.youtube.com/playlist?list=PL06Unzn1hDrizkhhD0L9nROFnfqxtBVwY)
 
 Code: Henrich, J. (2023). Code for Data Science 4 Ecologists in R: The Linear Model [R]. GitHub. https://github.com/jonaden94/TheLinearModel
 
@@ -35,5 +35,5 @@ Code: Henrich, J. (2023). Code for Data Science 4 Ecologists in R: The Linear Mo
 
 ## Polynomial Regression Analysis
 
-![Playlist polynomial regression analysis (3 parts)](https://youtube.com/playlist?list=PL06Unzn1hDrjsxYvyGOWImRvawEFajrwL)
+[Playlist polynomial regression analysis (3 parts)](https://youtube.com/playlist?list=PL06Unzn1hDrjsxYvyGOWImRvawEFajrwL)
 
